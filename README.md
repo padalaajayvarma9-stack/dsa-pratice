@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/padalaajayvarma9-stack/java-dsa-pratice/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/padalaajayvarma9-stack/java-dsa-pratice/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0733-flood-fill) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/padalaajayvarma9-stack/java-dsa-pratice/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/padalaajayvarma9-stack/java-dsa-pratice/tree/master/0217-contains-duplicate) |
 | [0424-longest-repeating-character-replacement](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0424-longest-repeating-character-replacement) |
+| [0560-subarray-sum-equals-k](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0560-subarray-sum-equals-k) |
 ## Sorting
 |  |
 | ------- |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0560-subarray-sum-equals-k) |
 ## String
 |  |
 | ------- |
