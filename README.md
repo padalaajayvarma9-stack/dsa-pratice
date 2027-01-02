@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/padalaajayvarma9-stack/java-dsa-pratice/tree/master/0217-contains-duplicate) |
 | [0424-longest-repeating-character-replacement](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0560-subarray-sum-equals-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0049-group-anagrams) |
 | [0424-longest-repeating-character-replacement](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/0424-longest-repeating-character-replacement) |
+| [1796-second-largest-digit-in-a-string](https://github.com/padalaajayvarma9-stack/dsa-pratice/tree/master/1796-second-largest-digit-in-a-string) |
 ## Monotonic Stack
 |  |
 | ------- |
